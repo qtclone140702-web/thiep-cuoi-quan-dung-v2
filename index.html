@@ -272,7 +272,7 @@
     /* Welcome Gate */
     .welcome-gate { position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center; color: #fff; text-align: center; padding: 22px; overflow: hidden; background: linear-gradient(135deg, #b9627b, #d2879d, #e5b3c2); transition: opacity 0.85s ease, visibility 0.85s ease; }
     .welcome-gate.hide { opacity: 0; visibility: hidden; pointer-events: none; }
-    .gate-bg-photo { position: absolute; inset: 0; background: url('anh1.jpg') center/cover no-repeat; filter: blur(4px) brightness(0.76); z-index: 0; }
+    .gate-bg-photo { position: absolute; inset: 0; background: url('damhoi/anh1.jpg') center/cover no-repeat; filter: blur(4px) brightness(0.76); z-index: 0; }
     .gate-overlay { position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(166, 87, 110, 0.42), rgba(74, 34, 46, 0.68)); z-index: 1; }
     .gate-card { position: relative; z-index: 2; width: 100%; max-width: 370px; padding: 36px 22px 32px; border: 1px solid rgba(231, 207, 160, 0.65); border-radius: 20px; background: rgba(92, 44, 58, 0.34); }
     .gate-kicker { letter-spacing: 3px; font-size: 0.78rem; text-transform: uppercase; color: #ffeef3; }
@@ -485,7 +485,7 @@
     </div>
   </div>
 
-  <!-- Lightbox có bộ đếm x / 27 + vuốt touchstart/touchend -->
+  <!-- Lightbox có bộ đếm x / 27 + vuốt ngang mobile -->
   <div class="modal-overlay" id="lightboxModal" onclick="if(event.target === this) closeLightbox()">
     <button type="button" class="lb-close" onclick="closeLightbox()" aria-label="Đóng ảnh">×</button>
     <button type="button" class="lb-nav-btn lb-prev" onclick="stepLightbox(-1, event)" aria-label="Ảnh trước">‹</button>
@@ -497,7 +497,12 @@
   </div>
 
   <script>
-    const backgroundPhotos = ['AC1258.jpg', 'anh1.jpg', 'anh2.jpg', 'CUO005.JPG'];
+    const backgroundPhotos = [
+      'damcuoi/AC1258.jpg',
+      'damhoi/anh1.jpg',
+      'damcuoi/anh2.jpg',
+      'damcuoi/CUO005.JPG'
+    ];
     const photoBgLayer = document.getElementById('photoBgLayer');
     const bgVeil = photoBgLayer.querySelector('.photo-bg-veil');
     backgroundPhotos.forEach((src, idx) => {
@@ -539,11 +544,33 @@
 
     // Album — mặc định 12 ảnh, cuộn xuống hiện từng ảnh, View more mở hết
     const weddingPhotos = [
-      'AC1258.jpg', 'anh1.jpg', 'anh2.jpg', 'COLO7588.jpg', 'COLO7589.jpg', 'COLO7592.jpg',
-      'COLO7594.jpg', 'COLO8667.jpg', 'COLO9378.jpg', 'COLO9826.jpg', 'COLO9946.jpg', 'COLO98261.jpg',
-      'CUO005.JPG', 'CUO585.jpg', 'CUO0676.JPG', 'CUO0775.jpg', 'CUO1001.jpg', 'CUO1221.jpg',
-      'CUO1361.JPG', 'CUO1419.jpg', 'CUO1525.jpg', 'CUO1558.JPG', 'CUO1621.jpg', 'CUO1681.jpg',
-      'CUO1699.jpg', 'CUO1763.jpg', 'CUO1820.jpg'
+      'damhoi/anh1.jpg',
+      'damhoi/COLO7588.jpg',
+      'damhoi/COLO7589.jpg',
+      'damhoi/COLO7592.jpg',
+      'damhoi/COLO7594.jpg',
+      'damhoi/COLO8667.jpg',
+      'damhoi/COLO9378.jpg',
+      'damhoi/COLO9826.jpg',
+      'damhoi/COLO9946.jpg',
+      'damhoi/COLO98261.jpg',
+      'damcuoi/AC1258.jpg',
+      'damcuoi/anh2.jpg',
+      'damcuoi/CUO005.JPG',
+      'damcuoi/CUO585.jpg',
+      'damcuoi/CUO0676.JPG',
+      'damcuoi/CUO0775.jpg',
+      'damcuoi/CUO1001.jpg',
+      'damcuoi/CUO1221.jpg',
+      'damcuoi/CUO1361.JPG',
+      'damcuoi/CUO1419.jpg',
+      'damcuoi/CUO1525.jpg',
+      'damcuoi/CUO1558.JPG',
+      'damcuoi/CUO1621.jpg',
+      'damcuoi/CUO1681.jpg',
+      'damcuoi/CUO1699.jpg',
+      'damcuoi/CUO1763.jpg',
+      'damcuoi/CUO1820.jpg'
     ];
 
     const INITIAL_VISIBLE = 12;
